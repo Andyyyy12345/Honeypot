@@ -123,7 +123,3 @@ La CI GitHub Actions (`.github/workflows/ci.yml`) lance `pytest` à chaque push 
 - Ne **jamais** monter `/var/run/docker.sock` dans ce conteneur : un attaquant qui compromet un leurre prendrait la main sur l'hôte.
 - `SSH_SANDBOX=simulate` (défaut) : aucune commande n'est réellement exécutée.
   `SSH_SANDBOX=docker` exécute via `docker exec sandbox_generique` (usage hors conteneur uniquement).
-
-## Perspectives
-
-Voir [docs/perspectives.md](docs/perspectives.md) (payload detection avancée, intégration SIEM / ELK).
